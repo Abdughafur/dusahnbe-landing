@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="tg" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title data-i18n="meta.title"></title>
+    <meta name="description" data-i18n-attr="content:meta.description" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" data-i18n-attr="content:meta.title" />
+    <meta property="og:description" data-i18n-attr="content:meta.description" />
+    <meta property="og:locale" data-i18n-attr="content:meta.ogLocale" />
+    <meta property="og:image" content="/media/hero-sunset-poster.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b0b0d" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <!--landing:preload-->
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.className = d.className.replace('no-js', 'js');
+        try {
+          var l = localStorage.getItem('dushanbe.lang');
+          if (l === 'en' || l === 'tg') d.lang = l;
+        } catch (e) {}
+        if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      })();
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip"></a>
+
+    <div class="preloader" aria-hidden="true">
+      <p class="preloader__word" data-i18n="hero.title"></p>
+      <div class="preloader__meta">
+        <span class="preloader__label" data-i18n="preloader.label"></span>
+        <span class="preloader__count">0</span>
+      </div>
+    </div>
+
+    <div class="progress" aria-hidden="true"><div class="progress__bar"></div></div>
+
+    <header class="site-header">
+      <a class="site-header__logo" href="#hero" data-magnetic
+        ><span data-i18n="hero.title"></span
+        ><span class="visually-hidden"> — <span data-i18n="a11y.home"></span></span
+      ></a>
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:a11y.langGroup">
+        <button type="button" class="lang-switch__btn" data-lang="tg" lang="tg" aria-pressed="true">
+          ТҶ
+        </button>
+        <button type="button" class="lang-switch__btn" data-lang="en" lang="en" aria-pressed="false">
+          EN
+        </button>
+      </div>
+    </header>
+
+    <nav class="dots" data-i18n-attr="aria-label:a11y.chapters">
+      <ul>
+        <li>
+          <a class="dots__item" href="#hero" data-dot="hero"
+            ><span class="dots__label" data-i18n="nav.dots.hero"></span
+          ></a>
+        </li>
+        <li>
+          <a class="dots__item" href="#morning" data-dot="morning"
+            ><span class="dots__label" data-i18n="nav.dots.morning"></span
+          ></a>
+        </li>
+        <li>
+          <a class="dots__item" href="#spring" data-dot="spring"
+            ><span class="dots__label" data-i18n="nav.dots.spring"></span
+          ></a>
+        </li>
+        <li>
+          <a class="dots__item" href="#newcity" data-dot="newcity"
+            ><span class="dots__label" data-i18n="nav.dots.newcity"></span
+          ></a>
+        </li>
+        <li>
+          <a class="dots__item" href="#stadium" data-dot="stadium"
+            ><span class="dots__label" data-i18n="nav.dots.stadium"></span
+          ></a>
+        </li>
+        <li>
+          <a class="dots__item" href="#evening" data-dot="evening"
+            ><span class="dots__label" data-i18n="nav.dots.evening"></span
+          ></a>
+        </li>
+        <li>
+          <a class="dots__item" href="#night" data-dot="night"
+            ><span class="dots__label" data-i18n="nav.dots.night"></span
+          ></a>
+        </li>
+      </ul>
+    </nav>
+
+    <main id="main" tabindex="-1">
+      <!-- 1. Hero -->
+      <section id="hero" class="hero" data-theme="ink" data-dot="hero" aria-labelledby="hero-title">
+        <div class="hero__media">
+          <div class="media" data-clip="hero-sunset" data-priority="high"></div>
+        </div>
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="hero__dim" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="hero__kicker eyebrow"><span data-i18n="hero.kicker"></span></p>
+          <h1 id="hero-title" class="hero__title"><span data-i18n="hero.title"></span></h1>
+          <p class="hero__subtitle"><span data-i18n="hero.subtitle"></span></p>
+        </div>
+        <div class="hero__bottom">
+          <nav
+            class="hero__chapters"
+            data-i18n-list="nav.links"
+            data-targets="morning,spring,newcity,evening,night"
+            data-i18n-attr="aria-label:a11y.chapters"
+          ></nav>
+          <a class="hero__scroll" href="#manifesto" data-magnetic>
+            <span data-i18n="hero.scroll"></span>
+            <i class="hero__scroll-line" aria-hidden="true"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Manifesto -->
+      <section
+        id="manifesto"
+        class="manifesto"
+        data-theme="paper"
+        data-dot="hero"
+        aria-labelledby="manifesto-heading"
+      >
+        <h2 id="manifesto-heading" class="visually-hidden" data-i18n="manifesto.heading"></h2>
+        <div class="manifesto__stage">
+          <i class="flag-line" aria-hidden="true"></i>
+          <p class="manifesto__text" data-i18n="manifesto.text"></p>
+        </div>
+      </section>
+
+      <!-- 3. Numbers -->
+      <section
+        id="numbers"
+        class="numbers"
+        data-theme="ink"
+        data-dot="hero"
+        aria-labelledby="numbers-heading"
+      >
+        <div class="numbers__media"><div class="media" data-clip="flag-day"></div></div>
+        <div class="numbers__shade" aria-hidden="true"></div>
+        <div class="numbers__inner">
+          <h2 id="numbers-heading" class="visually-hidden" data-i18n="numbers.heading"></h2>
+          <ul class="numbers__grid">
+            <li class="stat">
+              <p class="stat__value">
+                <span class="stat__num"
+                  ><span class="stat__ghost" data-i18n="numbers.1.value"></span
+                  ><span class="stat__live" aria-hidden="true"></span
+                ></span>
+                <span class="stat__unit" data-i18n="numbers.1.unit"></span>
+              </p>
+              <p class="stat__label" data-i18n="numbers.1.label"></p>
+            </li>
+            <li class="stat">
+              <p class="stat__value">
+                <span class="stat__num"
+                  ><span class="stat__ghost" data-i18n="numbers.2.value"></span
+                  ><span class="stat__live" aria-hidden="true"></span
+                ></span>
+              </p>
+              <p class="stat__label" data-i18n="numbers.2.label"></p>
+            </li>
+            <li class="stat">
+              <p class="stat__value">
+                <span class="stat__num"
+                  ><span class="stat__ghost" data-i18n="numbers.3.value"></span
+                  ><span class="stat__live" aria-hidden="true"></span
+                ></span>
+                <span class="stat__unit" data-i18n="numbers.3.unit"></span>
+              </p>
+              <p class="stat__label" data-i18n="numbers.3.label"></p>
+            </li>
+            <li class="stat">
+              <p class="stat__value">
+                <span class="stat__num"
+                  ><span class="stat__ghost" data-i18n="numbers.4.value"></span
+                  ><span class="stat__live" aria-hidden="true"></span
+                ></span>
+              </p>
+              <p class="stat__label" data-i18n="numbers.4.label"></p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. Morning -->
+      <section
+        id="morning"
+        class="chapter chapter--morning"
+        data-theme="morning"
+        data-dot="morning"
+        aria-labelledby="morning-title"
+      >
+        <div class="chapter__stage">
+          <div class="chapter__copy">
+            <p class="eyebrow"><span data-i18n="morning.eyebrow"></span></p>
+            <h2 id="morning-title" class="chapter__title" data-i18n="morning.title"></h2>
+            <p class="chapter__text"><span data-i18n="morning.text"></span></p>
+          </div>
+          <div class="chapter__frame" data-cursor="view">
+            <div class="media" data-clip="morning-aerial"></div>
+            <div class="media media--second" data-clip="lake-morning"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Spring -->
+      <section
+        id="spring"
+        class="spring"
+        data-theme="spring"
+        data-dot="spring"
+        aria-labelledby="spring-title"
+      >
+        <div class="spring__pin">
+          <div class="spring__track">
+            <div class="spring__intro">
+              <p class="eyebrow"><span data-i18n="spring.eyebrow"></span></p>
+              <h2 id="spring-title" class="chapter__title" data-i18n="spring.title"></h2>
+              <p class="chapter__text"><span data-i18n="spring.text"></span></p>
+            </div>
+            <ul class="spring__cards">
+              <li class="card" data-cursor="view">
+                <div class="card__inner">
+                  <div
+                    class="card__media media"
+                    data-clip="somoni-tulips"
+                    data-sizes="(max-width: 768px) 90vw, 640px"
+                  ></div>
+                  <h3 class="card__caption">
+                    <span class="card__index" aria-hidden="true">01</span><span data-i18n="spring.c1"></span>
+                  </h3>
+                </div>
+              </li>
+              <li class="card" data-cursor="view">
+                <div class="card__inner">
+                  <div
+                    class="card__media media"
+                    data-clip="fountain-towers"
+                    data-sizes="(max-width: 768px) 90vw, 640px"
+                  ></div>
+                  <h3 class="card__caption">
+                    <span class="card__index" aria-hidden="true">02</span><span data-i18n="spring.c2"></span>
+                  </h3>
+                </div>
+              </li>
+              <li class="card" data-cursor="view">
+                <div class="card__inner">
+                  <div
+                    class="card__media media"
+                    data-clip="tulip-avenue"
+                    data-sizes="(max-width: 768px) 90vw, 640px"
+                  ></div>
+                  <h3 class="card__caption">
+                    <span class="card__index" aria-hidden="true">03</span><span data-i18n="spring.c3"></span>
+                  </h3>
+                </div>
+              </li>
+              <li class="card" data-cursor="view">
+                <div class="card__inner">
+                  <div
+                    class="card__media media"
+                    data-clip="green-bus"
+                    data-sizes="(max-width: 768px) 90vw, 640px"
+                  ></div>
+                  <h3 class="card__caption">
+                    <span class="card__index" aria-hidden="true">04</span><span data-i18n="spring.c4"></span>
+                  </h3>
+                </div>
+              </li>
+              <li class="card" data-cursor="view">
+                <div class="card__inner">
+                  <div
+                    class="card__media media"
+                    data-clip="tulip-carpet"
+                    data-sizes="(max-width: 768px) 90vw, 640px"
+                  ></div>
+                  <h3 class="card__caption">
+                    <span class="card__index" aria-hidden="true">05</span><span data-i18n="spring.c5"></span>
+                  </h3>
+                </div>
+              </li>
+              <li class="card" data-cursor="view">
+                <div class="card__inner">
+                  <div
+                    class="card__media media"
+                    data-clip="blossom"
+                    data-sizes="(max-width: 768px) 90vw, 640px"
+                  ></div>
+                  <h3 class="card__caption">
+                    <span class="card__index" aria-hidden="true">06</span><span data-i18n="spring.c6"></span>
+                  </h3>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. New city -->
+      <section
+        id="newcity"
+        class="newcity"
+        data-theme="modern"
+        data-dot="newcity"
+        aria-labelledby="newcity-title"
+      >
+        <div class="newcity__grid">
+          <div class="newcity__copy">
+            <p class="eyebrow"><span data-i18n="newcity.eyebrow"></span></p>
+            <h2 id="newcity-title" class="chapter__title" data-i18n="newcity.title"></h2>
+            <p class="chapter__text"><span data-i18n="newcity.text"></span></p>
+          </div>
+          <div class="newcity__frames">
+            <figure class="frame frame--shade newcity__frame" data-cursor="view">
+              <div class="media" data-clip="city-modern" data-sizes="(max-width: 768px) 100vw, 60vw"></div>
+            </figure>
+            <figure class="frame frame--shade newcity__frame newcity__frame--tall" data-cursor="view">
+              <div class="media" data-clip="palace-dusk" data-sizes="(max-width: 768px) 100vw, 60vw"></div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Stadium -->
+      <section
+        id="stadium"
+        class="stadium"
+        data-theme="night"
+        data-dot="stadium"
+        aria-labelledby="stadium-title"
+      >
+        <div class="stadium__intro">
+          <div class="stadium__circle" data-cursor="view">
+            <div class="media" data-clip="stadium-top"></div>
+          </div>
+          <div class="stadium__intro-shade" aria-hidden="true"></div>
+          <div class="stadium__copy">
+            <p class="eyebrow"><span data-i18n="stadium.eyebrow"></span></p>
+            <h2 id="stadium-title" class="chapter__title" data-i18n="stadium.title"></h2>
+          </div>
+        </div>
+        <div class="stadium__scrub">
+          <div class="scrub media" data-scrub="stadium-timelapse"></div>
+          <div class="stadium__scrub-shade" aria-hidden="true"></div>
+          <div class="stadium__hud">
+            <p class="stadium__time">
+              <span class="stadium__clock" aria-hidden="true">05:00</span>
+              <span class="stadium__range">05:00 → 12:00</span>
+            </p>
+            <p class="stadium__text"><span data-i18n="stadium.text"></span></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Evening -->
+      <section
+        id="evening"
+        class="evening"
+        data-theme="evening"
+        data-dot="evening"
+        aria-labelledby="evening-title"
+      >
+        <div class="evening__head">
+          <p class="eyebrow"><span data-i18n="evening.eyebrow"></span></p>
+          <h2 id="evening-title" class="evening__title" data-i18n="evening.title"></h2>
+        </div>
+        <div class="evening__media">
+          <figure class="frame evening__wide" data-cursor="view">
+            <div class="media" data-clip="avenue-dusk"></div>
+          </figure>
+          <p class="chapter__text evening__text"><span data-i18n="evening.text"></span></p>
+          <figure class="frame evening__side" data-cursor="view">
+            <div class="media" data-clip="landmark-tower" data-sizes="(max-width: 768px) 100vw, 60vw"></div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 9. Night -->
+      <section id="night" class="night" data-theme="night" data-dot="night" aria-labelledby="night-title">
+        <div class="night__scrub">
+          <div class="scrub media" data-scrub="night-city"></div>
+          <div class="night__shade" aria-hidden="true"></div>
+          <div class="night__copy">
+            <p class="eyebrow"><span data-i18n="night.eyebrow"></span></p>
+            <h2 id="night-title" class="chapter__title night__title" data-i18n="night.title"></h2>
+            <ol class="night__lines">
+              <li><span data-i18n="night.line1"></span></li>
+              <li><span data-i18n="night.line2"></span></li>
+              <li><span data-i18n="night.line3"></span></li>
+            </ol>
+          </div>
+        </div>
+        <div class="night__pair">
+          <figure class="frame night__frame" data-cursor="view">
+            <div class="media" data-clip="night-avenue" data-sizes="(max-width: 768px) 100vw, 50vw"></div>
+          </figure>
+          <figure class="frame night__frame" data-cursor="view">
+            <div class="media" data-clip="night-colors" data-sizes="(max-width: 768px) 100vw, 50vw"></div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 10. Outro -->
+      <section id="outro" class="outro" data-theme="ink" data-dot="night" aria-labelledby="outro-title">
+        <div class="outro__media"><div class="media" data-clip="night-flag"></div></div>
+        <div class="outro__shade" aria-hidden="true"></div>
+        <div class="outro__content">
+          <h2 id="outro-title" class="outro__title" data-i18n="outro.title"></h2>
+          <div class="outro__after">
+            <p class="outro__text" data-i18n="outro.text"></p>
+            <button type="button" class="btn" data-magnetic data-scroll-top>
+              <span data-i18n="outro.cta"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <i class="flag-line" aria-hidden="true"></i>
+      <div class="site-footer__row">
+        <p data-i18n="footer.copy"></p>
+        <p data-i18n="footer.made"></p>
+      </div>
+      <p class="site-footer__credit" data-i18n="footer.credit"></p>
+    </footer>
+
+    <div class="cursor" aria-hidden="true">
+      <div class="cursor__follower">
+        <div class="cursor__ring"></div>
+        <span class="cursor__label" data-i18n="cursor.view"></span>
+      </div>
+      <div class="cursor__dot"></div>
+    </div>
+    <div class="grain" aria-hidden="true"></div>
+  </body>
+</html>

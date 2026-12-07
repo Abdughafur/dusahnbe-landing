@@ -1,0 +1,8 @@
+dist
+public/media
+media-src
+media-tmp
+media-check
+src/generated
+package-lock.json
+DUSHANBE_LANDING_PROMPT.md

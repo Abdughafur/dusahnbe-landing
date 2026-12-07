@@ -1,0 +1,203 @@
+{
+  "$comment": "Clip manifest for scripts/prepare-media.mjs. in/out are seconds in the source file. crop: 'bottom' (v1/v2: watermark bottom-left, credits bottom-right) or 'rotated' (v3/v4: portrait container with a sideways landscape picture, logo bottom-centre). kind: 'loop' (video) or 'scrub' (canvas image sequence; scrubFps defaults to 12, lowered where the 6 MB frame-set budget needs it). loop: 'xfade' (0.5 s end→start crossfade) or 'boomerang' (forward + reverse).",
+  "sources": {
+    "v1": "media-src/v1.mp4",
+    "v2": "media-src/v2.mp4",
+    "v3": "media-src/v3.mp4",
+    "v4": "media-src/v4.mp4"
+  },
+  "cropPresets": {
+    "bottom": "crop=1128:634:76:0",
+    "rotated": "transpose=2,crop=896:504:192:0"
+  },
+  "budgets": {
+    "heroBytes": 3000000,
+    "loop1280Bytes": 2000000,
+    "loop640Bytes": 800000,
+    "scrubSetBytes": 6000000,
+    "firstLoadBytes": 4000000
+  },
+  "clips": [
+    {
+      "id": "hero-sunset",
+      "source": "v1",
+      "in": 14,
+      "out": 24,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade",
+      "hero": true
+    },
+    {
+      "id": "flag-day",
+      "source": "v1",
+      "in": 1,
+      "out": 9,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "avenue-dusk",
+      "source": "v1",
+      "in": 31,
+      "out": 40,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "landmark-tower",
+      "source": "v1",
+      "in": 65.2,
+      "out": 71.2,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "night-avenue",
+      "source": "v1",
+      "in": 97,
+      "out": 104,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "night-flag",
+      "source": "v1",
+      "in": 114,
+      "out": 120,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "night-colors",
+      "source": "v1",
+      "in": 122,
+      "out": 128.4,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "night-city",
+      "source": "v1",
+      "in": 139,
+      "out": 150,
+      "crop": "bottom",
+      "kind": "scrub",
+      "scrubFps": 7.5
+    },
+    {
+      "id": "morning-aerial",
+      "source": "v2",
+      "in": 1,
+      "out": 8,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "lake-morning",
+      "source": "v2",
+      "in": 11.3,
+      "out": 16.5,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "somoni-tulips",
+      "source": "v2",
+      "in": 27.5,
+      "out": 33.5,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "fountain-towers",
+      "source": "v2",
+      "in": 36.6,
+      "out": 41,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "tulip-avenue",
+      "source": "v2",
+      "in": 41.4,
+      "out": 45.7,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "green-bus",
+      "source": "v2",
+      "in": 95.7,
+      "out": 101,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "tulip-carpet",
+      "source": "v2",
+      "in": 121.6,
+      "out": 131,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "blossom",
+      "source": "v2",
+      "in": 146.9,
+      "out": 151.5,
+      "crop": "bottom",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "city-modern",
+      "source": "v3",
+      "in": 15,
+      "out": 24,
+      "crop": "rotated",
+      "kind": "loop",
+      "loop": "xfade"
+    },
+    {
+      "id": "palace-dusk",
+      "source": "v4",
+      "in": 10.2,
+      "out": 16.3,
+      "crop": "rotated",
+      "kind": "loop",
+      "loop": "boomerang"
+    },
+    {
+      "id": "stadium-top",
+      "source": "v4",
+      "in": 0.1,
+      "out": 4.2,
+      "crop": "rotated",
+      "kind": "loop",
+      "loop": "boomerang"
+    },
+    {
+      "id": "stadium-timelapse",
+      "source": "v4",
+      "in": 33.4,
+      "out": 40.9,
+      "crop": "rotated",
+      "kind": "scrub",
+      "scrubFps": 16
+    }
+  ]
+}

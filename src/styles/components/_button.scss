@@ -1,0 +1,44 @@
+@use '../abstracts' as *;
+
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 34px;
+  overflow: hidden;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  isolation: isolate;
+  transition: color 0.45s var(--ease-out);
+  @include focus-ring;
+
+  // fill wipes up from the bottom on hover
+  &::before {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    content: '';
+    background: var(--paper);
+    border-radius: inherit;
+    transform: translateY(101%);
+    transition: transform 0.55s var(--ease-out);
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      color: var(--ink);
+
+      &::before {
+        transform: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+@use '../abstracts' as *;
+
+// 7. Stadium. Intro: `stadium-top` inside a circle that opens to full screen. Then a pinned canvas
+// scrub of the night → day timelapse with a running clock.
+
+.stadium__intro {
+  position: relative;
+  display: grid;
+  gap: 40px;
+  justify-items: center;
+  padding: 16vh var(--gutter) 10vh;
+  overflow: hidden;
+}
+
+.stadium__circle {
+  position: relative;
+  width: min(82vw, 560px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  transform: translateZ(0);
+}
+
+.stadium__intro-shade {
+  display: none;
+}
+
+.stadium__copy {
+  position: relative;
+  z-index: z(content);
+  display: grid;
+  gap: 22px;
+  justify-items: center;
+  text-align: center;
+}
+
+.stadium__scrub {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  color: var(--paper);
+}
+
+.stadium__scrub-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(0deg, rgba(8, 12, 30, 0.78) 0%, rgba(8, 12, 30, 0.2) 45%, transparent 70%),
+    linear-gradient(90deg, rgba(8, 12, 30, 0.35), transparent 60%);
+}
+
+.stadium__hud {
+  position: relative;
+  z-index: z(content);
+  display: grid;
+  gap: 22px;
+  justify-items: start;
+  padding: 0 var(--gutter) max(9vh, env(safe-area-inset-bottom));
+}
+
+.stadium__time {
+  display: grid;
+  gap: 10px;
+}
+
+.stadium__clock {
+  font-family: var(--font-display);
+  @include fluid(font-size, 72px, 208px);
+  font-weight: 700;
+  line-height: 0.86;
+  letter-spacing: -0.045em;
+  font-variant-numeric: tabular-nums;
+}
+
+.stadium__range {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  opacity: 0.72;
+}
+
+.stadium__text {
+  max-width: 34ch;
+  font-size: clamp(1rem, 1.25vw, 1.35rem);
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.stadium {
+  @include enhanced {
+    .stadium__intro {
+      height: 100vh;
+      height: 100lvh;
+      align-content: end;
+      padding: 0 var(--gutter) 12vh;
+    }
+
+    .stadium__circle {
+      position: absolute;
+      inset: 0;
+      width: auto;
+      aspect-ratio: auto;
+      border-radius: 0;
+    }
+
+    .stadium__intro-shade {
+      position: absolute;
+      inset: 0;
+      display: block;
+      pointer-events: none;
+      background: linear-gradient(0deg, rgba(13, 21, 48, 0.85), rgba(13, 21, 48, 0.25));
+      opacity: 0;
+    }
+
+    .stadium__copy {
+      color: var(--paper);
+    }
+
+    .stadium__scrub {
+      height: 100vh;
+      height: 100lvh;
+      min-height: 0;
+    }
+  }
+}

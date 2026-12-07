@@ -1,0 +1,122 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+:root {
+  @each $name, $value in $colors {
+    --#{$name}: #{$value};
+  }
+  --bg: #{map.get($colors, ink)};
+  --fg: #{map.get($colors, paper)};
+  --font-display: #{$font-display};
+  --font-body: #{$font-body};
+  --ease-cine: #{$ease-cine};
+  --ease-out: #{$ease-out};
+  --gutter: #{fluid-value(20px, 56px)};
+  --radius: #{radius(md)};
+
+  color-scheme: dark;
+}
+
+@each $name, $theme in $themes {
+  [data-theme='#{$name}'] {
+    --theme-bg: #{map.get($theme, bg)};
+    --theme-fg: #{map.get($theme, fg)};
+  }
+}
+
+// Without JS every chapter paints its own colours. With JS the sections are transparent and
+// ui.ts tweens :root --bg / --fg, so the whole page changes colour as one surface.
+main section[data-theme] {
+  color: var(--theme-fg);
+  background-color: var(--theme-bg);
+
+  :root.js & {
+    color: var(--fg);
+    background-color: transparent;
+  }
+}
+
+// SplitText masks (class + "-mask"): its inline overflow: clip would cut the Tajik macrons
+// (Ӣ Ӯ) and descenders (Қ Ҷ Ҳ) on tight line-heights; a clip-path that reaches a little past the
+// box hides the moving glyphs just the same without touching the layout.
+.split-line-mask,
+.split-char-mask {
+  overflow: visible !important;
+  clip-path: inset(-0.14em -0.3em -0.24em -0.3em);
+}
+
+.visually-hidden {
+  @include visually-hidden;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: z(preloader) + 1;
+  padding: 12px 18px;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--paper);
+  border-radius: 999px;
+  transform: translateY(-200%);
+  transition: transform 0.3s var(--ease-out);
+
+  &:focus-visible {
+    transform: none;
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+  }
+}
+
+main:focus {
+  outline: none;
+}
+
+// the three flag colours, only ever as this thin accent line
+.flag-line {
+  display: block;
+  width: 96px;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--flag-red) 0 33.33%,
+    var(--flag-white) 33.33% 66.66%,
+    var(--flag-green) 66.66% 100%
+  );
+  // hairline so the white third still reads on the paper background
+  box-shadow: 0 0 0 1px color-mix(in srgb, currentColor 22%, transparent);
+}
+
+// film grain over everything, so the 720p footage reads as a deliberate texture
+.grain {
+  position: fixed;
+  inset: -50%;
+  z-index: z(grain);
+  @include grain-overlay(0.06);
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: grain 1.2s steps(6) infinite;
+  }
+}
+
+@keyframes grain {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  20% {
+    transform: translate3d(-3%, 2%, 0);
+  }
+  40% {
+    transform: translate3d(2%, -3%, 0);
+  }
+  60% {
+    transform: translate3d(-2%, -1%, 0);
+  }
+  80% {
+    transform: translate3d(3%, 3%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}

@@ -1,0 +1,142 @@
+@use '../abstracts' as *;
+
+// 5. Spring. Static / mobile: intro + a grid of cards. Desktop enhanced: one pinned row that travels
+// sideways (the track is translated by spring.ts).
+
+.spring {
+  padding: 16vh 0;
+}
+
+.spring__intro {
+  display: grid;
+  gap: 26px;
+  justify-items: start;
+  max-width: 40rem;
+  padding: 0 var(--gutter);
+  margin-bottom: 56px;
+}
+
+.spring__cards {
+  display: grid;
+  gap: 22px;
+  padding: 0 var(--gutter);
+
+  @include respond(md) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.card__inner {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 20px;
+  transform-style: preserve-3d;
+
+  // legibility gradient under the caption
+  &::after {
+    position: absolute;
+    inset: auto 0 0;
+    z-index: 1;
+    height: 50%;
+    pointer-events: none;
+    content: '';
+    background: linear-gradient(0deg, rgba(20, 8, 12, 0.72), transparent);
+  }
+}
+
+// wider / taller than the card so the drift (spring.ts) never shows an edge
+.card__media.media {
+  inset: -8% 0;
+
+  @include respond(md) {
+    inset: 0 -12%;
+  }
+}
+
+.card__caption {
+  position: absolute;
+  right: 22px;
+  bottom: 20px;
+  left: 22px;
+  z-index: z(content);
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+  @include fluid(font-size, 19px, 26px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--paper);
+}
+
+.card__index {
+  flex: none;
+  font-family: var(--font-body);
+  font-size: 0.62em;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
+}
+
+@include respond(md) {
+  .spring {
+    @include enhanced {
+      height: 100vh;
+      height: 100lvh;
+      padding: 0;
+      overflow: hidden;
+    }
+  }
+
+  .spring__pin {
+    @include enhanced {
+      display: flex;
+      align-items: center;
+      height: 100%;
+    }
+  }
+
+  .spring__track {
+    @include enhanced {
+      display: flex;
+      gap: 5vw;
+      align-items: center;
+      width: max-content;
+      padding: 0 var(--gutter);
+      will-change: transform;
+    }
+  }
+
+  .spring__intro {
+    @include enhanced {
+      flex: none;
+      width: min(34vw, 520px);
+      padding: 0;
+      margin: 0;
+    }
+  }
+
+  .spring__cards {
+    @include enhanced {
+      display: flex;
+      gap: 2.6vw;
+      padding: 0;
+    }
+  }
+
+  .card {
+    @include enhanced {
+      flex: none;
+      height: 70vh;
+      aspect-ratio: 4 / 5;
+    }
+  }
+
+  .card__inner {
+    @include enhanced {
+      height: 100%;
+    }
+  }
+}

@@ -1,0 +1,98 @@
+// Design tokens. Colours from the brief; the flag colours are used only as a thin accent line.
+
+$colors: (
+  'ink': #0b0b0d,
+  'paper': #f4efe6,
+  'gold': #e8b04b,
+  'rose': #e36b6b,
+  'leaf': #3f8f5a,
+  'night': #0d1530,
+  'muted': rgba(244, 239, 230, 0.62),
+  'flag-red': #cc0000,
+  'flag-white': #ffffff,
+  'flag-green': #006600,
+);
+
+// Each chapter sets --theme-bg / --theme-fg; ui.ts tweens :root --bg / --fg to them (0.8 s).
+// morning gold → spring white/pink → modern grey → evening orange-violet → night navy
+$themes: (
+  ink: (
+    bg: #0b0b0d,
+    fg: #f4efe6,
+  ),
+  paper: (
+    bg: #f4efe6,
+    fg: #0b0b0d,
+  ),
+  morning: (
+    bg: #eed3a0,
+    fg: #23170a,
+  ),
+  spring: (
+    bg: #fbeeee,
+    fg: #2a1218,
+  ),
+  modern: (
+    bg: #1c2127,
+    fg: #eef0f2,
+  ),
+  evening: (
+    bg: #2a1433,
+    fg: #ffe9da,
+  ),
+  night: (
+    bg: #0d1530,
+    fg: #f4efe6,
+  ),
+);
+
+$spacing: (
+  1: 4px,
+  2: 8px,
+  3: 12px,
+  4: 16px,
+  5: 24px,
+  6: 32px,
+  7: 48px,
+  8: 64px,
+  9: 96px,
+  10: 128px,
+);
+
+$breakpoints: (
+  sm: 480px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1440px,
+);
+
+$radius: (
+  sm: 12px,
+  md: 24px,
+  lg: 32px,
+);
+
+$z-layers: (
+  base: 0,
+  content: 2,
+  chrome: 50,
+  cursor: 90,
+  grain: 95,
+  preloader: 100,
+);
+
+// Onest replaces Unbounded: Unbounded has no Ғ Ӣ Қ Ӯ Ҳ Ҷ (checked against the font cmap)
+$font-display: 'Onest Variable', 'Onest', system-ui, sans-serif;
+$font-body:
+  'Inter Variable',
+  'Inter',
+  system-ui,
+  -apple-system,
+  'Segoe UI',
+  sans-serif;
+
+$ease-cine: cubic-bezier(0.7, 0, 0.2, 1);
+$ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+// fractal-noise film grain (desaturated), tiled
+$grain-uri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");

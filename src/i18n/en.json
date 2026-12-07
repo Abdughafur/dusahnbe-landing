@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "Dushanbe — a city that wakes with the sun",
+    "description": "A cinematic journey through Dushanbe: morning, spring, the new city, evening and night.",
+    "ogLocale": "en_US"
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "langGroup": "Choose language",
+    "chapters": "Chapters",
+    "home": "Back to the start",
+    "play": "Play",
+    "pause": "Pause"
+  },
+  "preloader": {
+    "label": "The city is waking up…"
+  },
+  "hero": {
+    "kicker": "Capital of Tajikistan",
+    "title": "DUSHANBE",
+    "subtitle": "A city that wakes with the sun and falls asleep in lights",
+    "scroll": "Scroll to explore"
+  },
+  "nav": {
+    "links": "Morning · Spring · New city · Evening · Night",
+    "dots": {
+      "hero": "Dushanbe",
+      "morning": "Morning",
+      "spring": "Spring",
+      "newcity": "New city",
+      "stadium": "Sport",
+      "evening": "Evening",
+      "night": "Night"
+    }
+  },
+  "cursor": {
+    "view": "View"
+  },
+  "manifesto": {
+    "heading": "About the name",
+    "text": "Dushanbe takes its name from a market held here every Monday. In one century, a small village by the river grew into a city of gardens, fountains, wide avenues and glowing nights."
+  },
+  "numbers": {
+    "heading": "Dushanbe in numbers",
+    "1": { "value": "165", "unit": "m", "label": "height of the national flagpole" },
+    "2": { "value": "1924", "unit": "", "label": "the year Dushanbe became a capital" },
+    "3": { "value": "800", "unit": "m", "label": "approximately above sea level" },
+    "4": { "value": "1 000 000+", "unit": "", "label": "residents" }
+  },
+  "morning": {
+    "eyebrow": "01 — Morning",
+    "title": "First light",
+    "text": "The sun rises over the Hissar mountains and the city slowly turns gold. Lakes, parks and avenues get ready for a new day."
+  },
+  "spring": {
+    "eyebrow": "02 — Spring",
+    "title": "City of tulips",
+    "text": "In spring Dushanbe turns into one big garden: tulips on every avenue, fountains in every square.",
+    "c1": "Ismoil Somoni Monument",
+    "c2": "Fountains and glass towers",
+    "c3": "Avenues in bloom",
+    "c4": "Everyday city life",
+    "c5": "A carpet of tulips",
+    "c6": "Trees in blossom"
+  },
+  "newcity": {
+    "eyebrow": "03 — New city",
+    "title": "A city growing upward",
+    "text": "New districts, high-rises and grand architecture — Dushanbe takes on a new face every year."
+  },
+  "stadium": {
+    "eyebrow": "04 — Sport",
+    "title": "From night to day",
+    "text": "A new arena — a place where thousands of fans breathe as one."
+  },
+  "evening": {
+    "eyebrow": "05 — Evening",
+    "title": "Golden hour",
+    "text": "As the sun goes down, the main avenue turns into a river of light and the city's landmarks glow against a pink sky."
+  },
+  "night": {
+    "eyebrow": "06 — Night",
+    "title": "City of lights",
+    "line1": "The day ends.",
+    "line2": "The city just wakes up.",
+    "line3": "Thousands of lights — one Dushanbe."
+  },
+  "outro": {
+    "title": "Dushanbe is waiting",
+    "text": "Come and see it for yourself.",
+    "cta": "Back to the top ↑"
+  },
+  "footer": {
+    "copy": "© 2026 Dushanbe — a motion design project",
+    "made": "Made by Faridun Eshonov",
+    "credit": "Footage: Firdavs Bobonazarov, Abdullo Media"
+  }
+}

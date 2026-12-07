@@ -1,0 +1,47 @@
+@use '../abstracts' as *;
+
+// 6. New city: split screen, the copy stays (sticky) while the frames scroll past on the right.
+
+.newcity {
+  padding: 16vh var(--gutter);
+}
+
+.newcity__grid {
+  display: grid;
+  gap: 56px;
+
+  @include respond(md) {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 6vw;
+    align-items: start;
+  }
+}
+
+.newcity__copy {
+  display: grid;
+  gap: 26px;
+  justify-items: start;
+
+  @include respond(md) {
+    position: sticky;
+    top: 22vh;
+  }
+}
+
+.newcity__frames {
+  display: grid;
+  gap: 9vh;
+}
+
+.newcity__frame {
+  aspect-ratio: 16 / 10;
+}
+
+.newcity__frame--tall {
+  aspect-ratio: 4 / 3;
+
+  @include respond(md) {
+    width: 84%;
+    margin-left: auto;
+  }
+}

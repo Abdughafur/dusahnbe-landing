@@ -1,0 +1,101 @@
+@use '../abstracts' as *;
+
+// 9. Night: the main moment. A pinned canvas scrub of the city at night, three lines appearing one
+// after another, then two framed videos side by side.
+
+.night__scrub {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  color: var(--paper);
+}
+
+.night__shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 12, 30, 0.86) 0%,
+    rgba(8, 12, 30, 0.5) 55%,
+    rgba(8, 12, 30, 0.25) 100%
+  );
+  opacity: 0.75;
+}
+
+.night__copy {
+  position: relative;
+  z-index: z(content);
+  display: grid;
+  gap: 26px;
+  justify-items: start;
+  padding: 14vh var(--gutter);
+}
+
+.night__lines {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+  font-family: var(--font-display);
+  @include fluid(font-size, 21px, 38px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  counter-reset: night;
+
+  li {
+    display: flex;
+    gap: 0.9em;
+    align-items: baseline;
+    counter-increment: night;
+
+    &::before {
+      flex: none;
+      font-family: var(--font-body);
+      font-size: 0.42em;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      content: counter(night, decimal-leading-zero);
+      opacity: 0.6;
+    }
+  }
+}
+
+.night__pair {
+  display: grid;
+  gap: 40px;
+  padding: 14vh var(--gutter) 16vh;
+
+  @include respond(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.4vw;
+    align-items: start;
+  }
+}
+
+.night__frame {
+  aspect-ratio: 4 / 3;
+
+  @include respond(md) {
+    &:nth-child(2) {
+      margin-top: 14vh;
+    }
+  }
+}
+
+.night {
+  @include enhanced {
+    .night__scrub {
+      height: 100vh;
+      height: 100lvh;
+      min-height: 0;
+    }
+
+    .night__shade {
+      opacity: 0.55;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+@use 'sass:map';
+@use 'sass:math';
+@use 'tokens' as *;
+
+@function space($step) {
+  @return map.get($spacing, $step);
+}
+
+@function z($layer) {
+  @return map.get($z-layers, $layer);
+}
+
+@function radius($size) {
+  @return map.get($radius, $size);
+}
+
+@function to-rem($px) {
+  @return math.div(math.round(math.div($px, 16px) * 1000), 1000) * 1rem;
+}
+
+/// Fluid value between two viewport widths: clamp(min, a + b·vw, max).
+@function fluid-value($min, $max, $vmin: 375px, $vmax: 1440px) {
+  $slope: math.div($max - $min, $vmax - $vmin);
+  $intercept: $min - $slope * $vmin;
+  $vw: math.div(math.round($slope * 10000), 100);
+  @return clamp(to-rem($min), to-rem($intercept) + $vw * 1vw, to-rem($max));
+}

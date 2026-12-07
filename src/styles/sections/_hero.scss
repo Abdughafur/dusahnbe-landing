@@ -1,0 +1,153 @@
+@use '../abstracts' as *;
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.hero__media,
+.hero__shade,
+.hero__dim {
+  position: absolute;
+  inset: 0;
+}
+
+.hero__media {
+  will-change: transform;
+}
+
+.hero__shade {
+  background:
+    linear-gradient(180deg, rgba(11, 11, 13, 0.45) 0%, rgba(11, 11, 13, 0) 28%),
+    linear-gradient(0deg, rgba(11, 11, 13, 0.82) 0%, rgba(11, 11, 13, 0.25) 42%, rgba(11, 11, 13, 0) 62%);
+}
+
+.hero__dim {
+  background: var(--ink);
+  opacity: 0;
+}
+
+.hero__content {
+  position: relative;
+  z-index: z(content);
+  align-self: end;
+  padding: 18vh var(--gutter) 0;
+}
+
+.hero__kicker {
+  margin-bottom: 18px;
+}
+
+.hero__title {
+  margin-left: -0.04em;
+  font-size: clamp(3.5rem, 15.4vw, 17rem);
+  font-weight: 700;
+  line-height: 0.84;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+}
+
+.hero__subtitle {
+  max-width: 30ch;
+  margin-top: 22px;
+  font-size: clamp(1.05rem, 1.5vw, 1.5rem);
+  line-height: 1.4;
+  opacity: 0.88;
+  text-wrap: balance;
+}
+
+.hero__bottom {
+  position: relative;
+  z-index: z(content);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 32px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px var(--gutter) max(28px, env(safe-area-inset-bottom));
+}
+
+.hero__chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 0;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    opacity: 0.78;
+    transition: opacity 0.3s ease;
+    @include focus-ring;
+
+    @media (hover: hover) {
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+
+  span {
+    padding: 0 0.8em;
+    opacity: 0.45;
+  }
+}
+
+.hero__scroll {
+  display: inline-flex;
+  gap: 14px;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  @include focus-ring;
+}
+
+.hero__scroll-line {
+  position: relative;
+  display: block;
+  width: 1px;
+  height: 44px;
+  overflow: hidden;
+  background: rgba(244, 239, 230, 0.3);
+
+  &::after {
+    position: absolute;
+    inset: 0;
+    content: '';
+    background: var(--paper);
+
+    @media (prefers-reduced-motion: no-preference) {
+      animation: scroll-line 2.2s var(--ease-cine) infinite;
+    }
+  }
+}
+
+@keyframes scroll-line {
+  0% {
+    transform: translateY(-100%);
+  }
+  55%,
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+@include respond-down(md) {
+  .hero__chapters {
+    display: none;
+  }
+}

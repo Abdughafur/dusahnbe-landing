@@ -1,0 +1,97 @@
+@use '../abstracts' as *;
+
+// Header and dots use mix-blend-mode: difference, so white reads on every chapter colour and video.
+.site-header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: z(chrome);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: max(16px, env(safe-area-inset-top)) var(--gutter) 16px;
+  color: #fff;
+  pointer-events: none;
+  mix-blend-mode: difference;
+
+  > * {
+    pointer-events: auto;
+  }
+
+  &__logo {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    @include focus-ring;
+  }
+}
+
+.dots {
+  position: fixed;
+  top: 50%;
+  right: calc(var(--gutter) - 8px);
+  z-index: z(chrome);
+  color: #fff;
+  mix-blend-mode: difference;
+  transform: translateY(-50%);
+
+  ul {
+    display: grid;
+    gap: 2px;
+  }
+
+  @include respond-down(md) {
+    display: none;
+  }
+}
+
+.dots__item {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 28px;
+  padding: 0 8px;
+  @include focus-ring;
+
+  &::after {
+    flex: none;
+    width: 7px;
+    height: 7px;
+    content: '';
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    transition:
+      transform 0.4s var(--ease-out),
+      background-color 0.4s var(--ease-out);
+  }
+
+  &[aria-current='true']::after {
+    background: currentColor;
+    transform: scale(1.45);
+  }
+}
+
+.dots__label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(8px);
+  transition:
+    opacity 0.35s var(--ease-out),
+    transform 0.35s var(--ease-out);
+
+  .dots__item:hover &,
+  .dots__item:focus-visible & {
+    opacity: 1;
+    transform: none;
+  }
+}

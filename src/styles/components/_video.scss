@@ -1,0 +1,126 @@
+@use '../abstracts' as *;
+
+// Media block, pre-rendered by vite.config.ts:
+//   .media > img.media__ph (32 px blurred base64) + img.media__poster + video.media__video
+//   .scrub.media > img.media__ph + img.media__poster + canvas.scrub__canvas
+// Layers fade in on top of each other: placeholder → poster (.is-loaded) → video (.is-playing).
+
+.media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #111317;
+
+  // soft vignette: pulls the eye to the centre and hides the softness of 720p edges
+  &::after {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    content: '';
+    background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0, 0, 0, 0.32) 100%);
+  }
+}
+
+.media__ph,
+.media__poster,
+.media__video,
+.scrub__canvas {
+  @include cover-media;
+}
+
+.media__ph {
+  filter: blur(14px);
+  transform: scale(1.08);
+}
+
+.media__poster {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+
+  &.is-loaded {
+    opacity: 1;
+  }
+}
+
+// the hero poster is the LCP element: never hidden, never faded
+.media[data-priority='high'] .media__poster,
+:root.no-js .media__poster {
+  opacity: 1;
+  transition: none;
+}
+
+.media__video {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.media.is-playing .media__video {
+  opacity: 1;
+}
+
+.scrub__canvas {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.scrub.is-ready .scrub__canvas {
+  opacity: 1;
+}
+
+// reduced motion: videos wait for a click
+.media__play {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: z(content);
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  color: var(--ink);
+  background: rgba(244, 239, 230, 0.92);
+  border-radius: 50%;
+  @include focus-ring;
+
+  // play triangle
+  &::before {
+    width: 0;
+    height: 0;
+    margin-left: 4px;
+    content: '';
+    border-color: transparent transparent transparent currentColor;
+    border-style: solid;
+    border-width: 8px 0 8px 13px;
+  }
+
+  // pause bars
+  &.is-playing::before {
+    width: 12px;
+    height: 14px;
+    margin-left: 0;
+    border: 0;
+    border-right: 4px solid currentColor;
+    border-left: 4px solid currentColor;
+  }
+}
+
+// rounded frame around a media block
+.frame {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: radius(md);
+  // Safari: keep border-radius clipping while children are transformed
+  isolation: isolate;
+  transform: translateZ(0);
+}
+
+.frame--shade::before {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  height: 45%;
+  pointer-events: none;
+  content: '';
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.45), transparent);
+}

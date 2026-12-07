@@ -1,0 +1,37 @@
+@use '../abstracts' as *;
+
+.lang-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+
+  &__btn {
+    min-width: 46px;
+    height: 38px;
+    padding: 0 12px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    border-radius: 999px;
+    opacity: 0.7;
+    transition:
+      background-color 0.35s var(--ease-out),
+      color 0.35s var(--ease-out),
+      opacity 0.35s var(--ease-out);
+    @include focus-ring;
+
+    &[aria-pressed='true'] {
+      color: #000;
+      background: #fff;
+      opacity: 1;
+    }
+
+    @media (hover: hover) {
+      &:hover {
+        opacity: 1;
+      }
+    }
+  }
+}

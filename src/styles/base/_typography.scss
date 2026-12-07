@@ -1,0 +1,58 @@
+@use '../abstracts' as *;
+
+body {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 1.1vw, 1.25rem);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.eyebrow {
+  display: inline-flex;
+  gap: 0.9em;
+  align-items: center;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+
+  &::before {
+    width: 2.6em;
+    height: 1px;
+    content: '';
+    background: currentColor;
+    opacity: 0.6;
+  }
+}
+
+.chapter__title {
+  @include fluid(font-size, 44px, 124px);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.chapter__text {
+  max-width: 34ch;
+  font-size: clamp(1rem, 1.1vw, 1.25rem);
+  line-height: 1.6;
+  opacity: 0.82;
+  text-wrap: pretty;
+}

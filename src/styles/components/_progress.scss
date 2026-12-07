@@ -1,0 +1,22 @@
+@use '../abstracts' as *;
+
+.progress {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: z(chrome) + 1;
+  height: 2px;
+  pointer-events: none;
+}
+
+.progress__bar {
+  height: 100%;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+:root.no-js .progress {
+  display: none;
+}

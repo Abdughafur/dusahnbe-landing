@@ -1,0 +1,31 @@
+@use '../abstracts' as *;
+
+.manifesto {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 14vh var(--gutter);
+
+  @include enhanced {
+    height: 100vh;
+    height: 100lvh;
+    min-height: 0;
+  }
+}
+
+.manifesto__stage {
+  display: grid;
+  gap: 40px;
+  justify-items: start;
+  max-width: 1180px;
+}
+
+.manifesto__text {
+  font-family: var(--font-display);
+  @include fluid(font-size, 26px, 64px);
+  font-weight: 500;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  text-wrap: pretty;
+}

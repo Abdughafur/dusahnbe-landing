@@ -1,0 +1,668 @@
+{
+  "generatedAt": "2026-12-06T18:56:06.209Z",
+  "clips": {
+    "hero-sunset": {
+      "kind": "loop",
+      "hero": true,
+      "duration": 9.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/hero-sunset-640.webm",
+          "mp4": "/media/hero-sunset-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/hero-sunset-1280.webm",
+          "mp4": "/media/hero-sunset-1280.mp4"
+        }
+      },
+      "poster": "/media/hero-sunset-poster.webp",
+      "poster640": "/media/hero-sunset-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwBACdASogABIAPu1oqU8ppiOiMBgIATAdiUAYOYYoLFjexIgVzXnKB7dLRmEAAP5UZnUiXyhYHzTtO2sn13EN3LmZBd2BI7MB1nFldoyyNaFzG0+1lWQLbOeAehHPITHdx9x92Oy8Ft3Bc2rHLpCmVMsts5wAAAA=",
+      "posterBytes": 74626,
+      "poster640Bytes": 30064,
+      "bytes": {
+        "1280.mp4": 1237287,
+        "1280.webm": 1387846,
+        "640.mp4": 356950,
+        "640.webm": 423191
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "flag-day": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 7.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/flag-day-640.webm",
+          "mp4": "/media/flag-day-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/flag-day-1280.webm",
+          "mp4": "/media/flag-day-1280.mp4"
+        }
+      },
+      "poster": "/media/flag-day-poster.webp",
+      "poster640": "/media/flag-day-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwBACdASogABIAPuVcpE2pJSMiMAwBIByJZQDCoP8DAqzlWLib4WL4Davnr/ZIAP7qfsXg1gjtOkjvR5syNmGQDp5uanySFesi/MuVK6Kv6kElUZ+WOfflTziz8uZR6Ox4xuAU/A4xTg2TXVEGWt19kh1uEXcHvWqf714A",
+      "posterBytes": 58490,
+      "poster640Bytes": 23086,
+      "bytes": {
+        "1280.mp4": 915569,
+        "1280.webm": 1137997,
+        "640.mp4": 259372,
+        "640.webm": 361523
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "avenue-dusk": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 8.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/avenue-dusk-640.webm",
+          "mp4": "/media/avenue-dusk-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/avenue-dusk-1280.webm",
+          "mp4": "/media/avenue-dusk-1280.mp4"
+        }
+      },
+      "poster": "/media/avenue-dusk-poster.webp",
+      "poster640": "/media/avenue-dusk-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwBQCdASogABIAPu1opk2ppqOiMBgMATAdiWMAtRsRuEp/wLCVi4R053/PNnWuenfrKux546AAyd9ftKPjWmUVSFksc3/mA+UyKbq8tJscoByiQ7Xir8KUV/JZVDOZrdcWiaOIgt77gCJLShwiN5D1dENcoSo5+R7Plh/tpBoakQEAAAA=",
+      "posterBytes": 75538,
+      "poster640Bytes": 30460,
+      "bytes": {
+        "1280.mp4": 1433156,
+        "1280.webm": 1715656,
+        "640.mp4": 404828,
+        "640.webm": 563283
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "landmark-tower": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 5.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/landmark-tower-640.webm",
+          "mp4": "/media/landmark-tower-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/landmark-tower-1280.webm",
+          "mp4": "/media/landmark-tower-1280.mp4"
+        }
+      },
+      "poster": "/media/landmark-tower-poster.webp",
+      "poster640": "/media/landmark-tower-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASogABIAPu1mqk2ppaQiMAgBMB2JZgCdMxyESGMBX6uFRR2jMU9+SrkOYgVsAACrfQpV8+BGULB2pOXXlmKnP8fynrh/2qWZ9qKR59Y87mqnrJYeue8x4oCyoQkbMVMtZoiyq8R3pSbtOeCYFzv5Fl3U2xBKdKXkhr2EgAAA",
+      "posterBytes": 30814,
+      "poster640Bytes": 12976,
+      "bytes": {
+        "1280.mp4": 613501,
+        "1280.webm": 629913,
+        "640.mp4": 160209,
+        "640.webm": 209990
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "night-avenue": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 6.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/night-avenue-640.webm",
+          "mp4": "/media/night-avenue-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/night-avenue-1280.webm",
+          "mp4": "/media/night-avenue-1280.mp4"
+        }
+      },
+      "poster": "/media/night-avenue-poster.webp",
+      "poster640": "/media/night-avenue-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwBACdASogABIAPuFep02opSOiMAwBEBwJQBadAtqgO2UIKMl8AnAGHjT9iDgAYAAAyjX5eSJWjzuKuIM8CnGOPA4XkERxDNK5sUzgqXvVtm4bmDqwxf8pTp9lJ4/TfoKGEX/SMiZEjx70Yv8DOUQIkkopp6AAAAA=",
+      "posterBytes": 44890,
+      "poster640Bytes": 19994,
+      "bytes": {
+        "1280.mp4": 931583,
+        "1280.webm": 1172769,
+        "640.mp4": 281965,
+        "640.webm": 410695
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "night-flag": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 5.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/night-flag-640.webm",
+          "mp4": "/media/night-flag-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/night-flag-1280.webm",
+          "mp4": "/media/night-flag-1280.mp4"
+        }
+      },
+      "poster": "/media/night-flag-poster.webp",
+      "poster640": "/media/night-flag-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASogABIAPtlgpE2oJiOiN/qoAQAbCUAXYAU27kIkjVuxXkOjAAD+8HC3sDxv/UvzJwwZSSsIc41CdK4bdkXRMpuad7zQLKut38NFNbZVwyZGh3cNgYAjAAAA",
+      "posterBytes": 43106,
+      "poster640Bytes": 18658,
+      "bytes": {
+        "1280.mp4": 785058,
+        "1280.webm": 1261631,
+        "640.mp4": 251552,
+        "640.webm": 470156
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "night-colors": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 5.867,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/night-colors-640.webm",
+          "mp4": "/media/night-colors-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/night-colors-1280.webm",
+          "mp4": "/media/night-colors-1280.mp4"
+        }
+      },
+      "poster": "/media/night-colors-poster.webp",
+      "poster640": "/media/night-colors-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBQCdASogABIAPu1sq1GppaOiqAqpMB2JZACw7BEa/9RxmxciPNl0eX3pgyZtP/AcAAD+rVGrOMVAYx6kc2XB0dt6oBNeNp9kxictE01n4AUTWJQIIvezjE67a5eoQ17Q04jfCP0ONgp3j5CcVf2t+qiZb0kpmESwYlNDEpYeMt9/iep6fEnDoU/2+TB4AAA=",
+      "posterBytes": 73996,
+      "poster640Bytes": 29886,
+      "bytes": {
+        "1280.mp4": 1131784,
+        "1280.webm": 1923839,
+        "640.mp4": 353187,
+        "640.webm": 663806
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "night-city": {
+      "kind": "scrub",
+      "duration": 11.067,
+      "width": 1280,
+      "height": 720,
+      "frames": 83,
+      "fps": 7.5,
+      "pattern": {
+        "640": "/media/night-city/640/frame-{n}.webp",
+        "1280": "/media/night-city/1280/frame-{n}.webp"
+      },
+      "poster": "/media/night-city-poster.webp",
+      "poster640": "/media/night-city-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASogABIAPt1WpU2opKOsN/qoAYAbiWMAw6wpuM5vbzVr6HAA/u+n7V5EcXnFxL+C5Pw1zDuiNEw4OJR/fvw/Kk892/PFKuQSO560O76X0LEAAA==",
+      "posterBytes": 90672,
+      "poster640Bytes": 31910,
+      "bytes": {
+        "640": 2045692,
+        "1280": 5774024
+      },
+      "quality": 50
+    },
+    "morning-aerial": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 6.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/morning-aerial-640.webm",
+          "mp4": "/media/morning-aerial-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/morning-aerial-1280.webm",
+          "mp4": "/media/morning-aerial-1280.mp4"
+        }
+      },
+      "poster": "/media/morning-aerial-poster.webp",
+      "poster640": "/media/morning-aerial-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADQBACdASogABIAPuFUpU2opCOiN/qoARAcCUAWnQQ0zQQxYUPpYEp2u1N7Oh0VwAD+yCeyeh74HCKzBtJD5ZyecCatx1enr/paXCI8+q3iZ/142endjOuqmULqLoCCMgx/x2MmMSjvROJV1UAYRYaC9skJBfO1mK21SLrAlCY5QAAA",
+      "posterBytes": 50542,
+      "poster640Bytes": 20780,
+      "bytes": {
+        "1280.mp4": 606575,
+        "1280.webm": 681318,
+        "640.mp4": 169348,
+        "640.webm": 218967
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "lake-morning": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 4.667,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/lake-morning-640.webm",
+          "mp4": "/media/lake-morning-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/lake-morning-1280.webm",
+          "mp4": "/media/lake-morning-1280.mp4"
+        }
+      },
+      "poster": "/media/lake-morning-poster.webp",
+      "poster640": "/media/lake-morning-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASogABIAPu1oqk8ppiOiMBgIATAdiWIAnTmMgHJfc6HZn4hMbzZauBqpcoAA/lm0yPAmGmDsfzHMoM2qtkvNXyb61d1nda3k6yr8x/dKd/ml4pUSmq7PUro5HXaKa8xfaEnM2DxsJ2//7VK7MIipHcGGh+AKAQd3Hqctsa5oT1rCi/4AAAA=",
+      "posterBytes": 73800,
+      "poster640Bytes": 30276,
+      "bytes": {
+        "1280.mp4": 720195,
+        "1280.webm": 985914,
+        "640.mp4": 207848,
+        "640.webm": 353748
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "somoni-tulips": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 5.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/somoni-tulips-640.webm",
+          "mp4": "/media/somoni-tulips-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/somoni-tulips-1280.webm",
+          "mp4": "/media/somoni-tulips-1280.mp4"
+        }
+      },
+      "poster": "/media/somoni-tulips-poster.webp",
+      "poster640": "/media/somoni-tulips-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQBACdASogABIAPu1kp02ppaOiMBgMATAdiWwAnQAQ68ha3pxWf4SYlRUBeEAA+mm/LgwG1P31hjg8GF/dACGdMg9a9CXphFcGxj0LBLz+vdKt8GRtGXXegcE6qTjI1fE6q/G/Zfe90H6KAfdwSilz5xMOoGbcT22dQ/04TVDcAA==",
+      "posterBytes": 77262,
+      "poster640Bytes": 32334,
+      "bytes": {
+        "1280.mp4": 1666050,
+        "1280.webm": 1923561,
+        "640.mp4": 472757,
+        "640.webm": 743698
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": 2692,
+        "640.mp4": null,
+        "640.webm": 969
+      }
+    },
+    "fountain-towers": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 3.867,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/fountain-towers-640.webm",
+          "mp4": "/media/fountain-towers-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/fountain-towers-1280.webm",
+          "mp4": "/media/fountain-towers-1280.mp4"
+        }
+      },
+      "poster": "/media/fountain-towers-poster.webp",
+      "poster640": "/media/fountain-towers-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBQCdASogABIAPu1or1CppaQiqAqpMB2JYgC1GoFWAAgJgc0bCdIKIlCAS3Q/hxG+rAD+8qJn2M06Ogxp+Zq+Nr7+JzkV2XdpyrRp2amB7ON9igSNLN50zalH+2GoQiCmgErdgWGb5eH67ihInUyjkOlJHGOWQn9xNFdm77MutDRFaXipqz2EH05zlMakyRjlG/nY7d6k8gAA",
+      "posterBytes": 90792,
+      "poster640Bytes": 38666,
+      "bytes": {
+        "1280.mp4": 1916163,
+        "1280.webm": 1652157,
+        "640.mp4": 532434,
+        "640.webm": 705760
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": 3806,
+        "640.mp4": null,
+        "640.webm": 1522
+      }
+    },
+    "tulip-avenue": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 3.767,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/tulip-avenue-640.webm",
+          "mp4": "/media/tulip-avenue-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/tulip-avenue-1280.webm",
+          "mp4": "/media/tulip-avenue-1280.mp4"
+        }
+      },
+      "poster": "/media/tulip-avenue-poster.webp",
+      "poster640": "/media/tulip-avenue-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBQCdASogABIAPu1qqU8ppiOiMBgIATAdiWgAnTKEfibwAdWvnGq9762oGtYa4FEP3nRgAP6QHQdOUpr6Da5hA7NfbwMkQJNges9UZxhtCV10lBueQsQ5mOors2RTIpxG4bMuyuFuXBLv2W7eVtbUFXPNnKXtFZ7HkbibsdGHiFnuCljVKCfTtUUkcPHYco+c1eAA",
+      "posterBytes": 85576,
+      "poster640Bytes": 35182,
+      "bytes": {
+        "1280.mp4": 1145554,
+        "1280.webm": 1764674,
+        "640.mp4": 333868,
+        "640.webm": 615228
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "green-bus": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 4.767,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/green-bus-640.webm",
+          "mp4": "/media/green-bus-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/green-bus-1280.webm",
+          "mp4": "/media/green-bus-1280.mp4"
+        }
+      },
+      "poster": "/media/green-bus-poster.webp",
+      "poster640": "/media/green-bus-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQBACdASogABIAPuFaqE2opSQiMAwBEBwJQBadA9GNVKnNyxphbWatJemvH+RLAAD+ajnTpkUsH04mfS4zlHFF7mQrbCJXJ1Aix8gByEvsucJMGYeLiNeOZbK7yBUUQLZsRfyYqryi2s2TpGOom8VCxSHmbWKNaiYOZoAAAAA=",
+      "posterBytes": 115970,
+      "poster640Bytes": 45026,
+      "bytes": {
+        "1280.mp4": 1851386,
+        "1280.webm": 1951431,
+        "640.mp4": 702109,
+        "640.webm": 745104
+      },
+      "capKbps": {
+        "1280.mp4": 2778,
+        "1280.webm": 3087,
+        "640.mp4": null,
+        "640.webm": 1111
+      }
+    },
+    "tulip-carpet": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 8.866,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/tulip-carpet-640.webm",
+          "mp4": "/media/tulip-carpet-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/tulip-carpet-1280.webm",
+          "mp4": "/media/tulip-carpet-1280.mp4"
+        }
+      },
+      "poster": "/media/tulip-carpet-poster.webp",
+      "poster640": "/media/tulip-carpet-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAwBQCdASogABIAPuVipU2pJaOiMAwBIByJaADCst8DUqP37cTKv4L8gmmcCTlvBB9lOAD+0csjb8eu1XqPAPiaZaXO6QZ+frnl+39j9ekbgf6qugVEoG3KOrZZLt+RE8PDIxUWuf4BdLf2m6HnaFHLnBYrc/vwuzpo3Qw19rbnStCDigxRIgz78PDe58Ox15oHXAIqAAA=",
+      "posterBytes": 152288,
+      "poster640Bytes": 60020,
+      "bytes": {
+        "1280.mp4": 1983953,
+        "1280.webm": 1846719,
+        "640.mp4": 716844,
+        "640.webm": 757968
+      },
+      "capKbps": {
+        "1280.mp4": 1660,
+        "1280.webm": 1293,
+        "640.mp4": 597,
+        "640.webm": 504
+      }
+    },
+    "blossom": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 4.067,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/blossom-640.webm",
+          "mp4": "/media/blossom-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/blossom-1280.webm",
+          "mp4": "/media/blossom-1280.mp4"
+        }
+      },
+      "poster": "/media/blossom-poster.webp",
+      "poster640": "/media/blossom-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBQCdASogABIAPu1mqk2ppaQiMAgBMB2JQBWAA+RT7yIJtj66dpY1P7tF9TjZ9AGxoAD+qGV2xPvD5EITBBtzMJJK9XkcvYpqOGQcQ/t0ZbXg+uq8TSs0cQYcsKle+hHHsDE/N9t4kh1hgncMi0r4EFd1/YDVFRhlQ25O/zBf8asqZdoQHP0iKX1FAoAA",
+      "posterBytes": 158882,
+      "poster640Bytes": 64352,
+      "bytes": {
+        "1280.mp4": 1899929,
+        "1280.webm": 1878131,
+        "640.mp4": 756643,
+        "640.webm": 747082
+      },
+      "capKbps": {
+        "1280.mp4": 3257,
+        "1280.webm": 2886,
+        "640.mp4": 1302,
+        "640.webm": 1116
+      }
+    },
+    "city-modern": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 8.467,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/city-modern-640.webm",
+          "mp4": "/media/city-modern-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/city-modern-1280.webm",
+          "mp4": "/media/city-modern-1280.mp4"
+        }
+      },
+      "poster": "/media/city-modern-poster.webp",
+      "poster640": "/media/city-modern-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBQCdASogABIAPuFep02opSOiMAwBEBwJZQC7M1XC+NRN97ERYZf6l9Uj7RJbKkLQAP7D8RsvxNh0PkzCsgbvBymCIKyrGp721U21naGjZhBLd3HNYUWCn8uQT1fdiEPN7Q4qEU5MHUl36eOQ8HLR9IpmsIt2XbeGZ/KskZbyHBkNp0tYT5NvVoRvoH8xNmxZY/M4QiInoi1oHAkHBwAA",
+      "posterBytes": 99118,
+      "poster640Bytes": 44164,
+      "bytes": {
+        "1280.mp4": 1638721,
+        "1280.webm": 1996711,
+        "640.mp4": 490569,
+        "640.webm": 745971
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": 1738,
+        "640.mp4": null,
+        "640.webm": 695
+      }
+    },
+    "palace-dusk": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 12.133,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/palace-dusk-640.webm",
+          "mp4": "/media/palace-dusk-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/palace-dusk-1280.webm",
+          "mp4": "/media/palace-dusk-1280.mp4"
+        }
+      },
+      "poster": "/media/palace-dusk-poster.webp",
+      "poster640": "/media/palace-dusk-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQBACdASogABIAPulipE2pJaMiMAwBIB0JZwDOOCHoTPqFKgM5LxnYaopImJhiAAD92C4pEDikjUHksC2J+NMnBmyNtLZEX7SV9HWWIp/U6un1sEPIl4vasX9lCyv5/AAAAA==",
+      "posterBytes": 48180,
+      "poster640Bytes": 22380,
+      "bytes": {
+        "1280.mp4": 1706544,
+        "1280.webm": 1953156,
+        "640.mp4": 477443,
+        "640.webm": 612461
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "stadium-top": {
+      "kind": "loop",
+      "hero": false,
+      "duration": 8.133,
+      "width": 1280,
+      "height": 720,
+      "sources": {
+        "640": {
+          "webm": "/media/stadium-top-640.webm",
+          "mp4": "/media/stadium-top-640.mp4"
+        },
+        "1280": {
+          "webm": "/media/stadium-top-1280.webm",
+          "mp4": "/media/stadium-top-1280.mp4"
+        }
+      },
+      "poster": "/media/stadium-top-poster.webp",
+      "poster640": "/media/stadium-top-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBQCdASogABIAPu1mq08ppaOiMBgIATAdiWYAnTLje07wASf/YynpQWbLPhYYRebiARmUAP0os+wMjsMyO4UlIX4DLeAtahtOytgbAaq338M2SHnfzELBer320nVXk+bOYUfCJ2VAYcOquRyOH4o/6mfv3obQYhMpjH9OqJUpdWmPPXWPGWxm4ZhwAA==",
+      "posterBytes": 44580,
+      "poster640Bytes": 21384,
+      "bytes": {
+        "1280.mp4": 1027112,
+        "1280.webm": 1099879,
+        "640.mp4": 261635,
+        "640.webm": 367121
+      },
+      "capKbps": {
+        "1280.mp4": null,
+        "1280.webm": null,
+        "640.mp4": null,
+        "640.webm": null
+      }
+    },
+    "stadium-timelapse": {
+      "kind": "scrub",
+      "duration": 7.5,
+      "width": 1280,
+      "height": 720,
+      "frames": 120,
+      "fps": 16,
+      "pattern": {
+        "640": "/media/stadium-timelapse/640/frame-{n}.webp",
+        "1280": "/media/stadium-timelapse/1280/frame-{n}.webp"
+      },
+      "poster": "/media/stadium-timelapse-poster.webp",
+      "poster640": "/media/stadium-timelapse-poster-640.webp",
+      "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwBACdASogABIAPu1iqE2ppaOiMAgBMB2JQBWABEP2/fs+fdQ+CyTCxR3jAAD+8tPY4nQmtg18I1I02xJ3IaTEoygjX1d7QVSbBpY3lbR1gfxzge2YmVeoIAA=",
+      "posterBytes": 16890,
+      "poster640Bytes": 7316,
+      "bytes": {
+        "640": 987872,
+        "1280": 2275950
+      },
+      "quality": 65
+    }
+  },
+  "budgets": {
+    "heroBytes": 3000000,
+    "loop1280Bytes": 2000000,
+    "loop640Bytes": 800000,
+    "scrubSetBytes": 6000000,
+    "firstLoadBytes": 4000000
+  }
+}

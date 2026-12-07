@@ -1,0 +1,60 @@
+@use '../abstracts' as *;
+
+.outro {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  color: var(--paper);
+  text-align: center;
+  background: var(--ink);
+
+  @include enhanced {
+    height: 100vh;
+    height: 100lvh;
+    min-height: 0;
+  }
+}
+
+.outro__media,
+.outro__shade {
+  position: absolute;
+  inset: 0;
+}
+
+.outro__shade {
+  background: var(--ink);
+  opacity: 0.7;
+}
+
+.outro__content {
+  position: relative;
+  z-index: z(content);
+  display: grid;
+  gap: 44px;
+  justify-items: center;
+  padding: 12vh var(--gutter);
+}
+
+.outro__title {
+  max-width: 11ch;
+  @include fluid(font-size, 52px, 176px);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.outro__after {
+  display: grid;
+  gap: 30px;
+  justify-items: center;
+}
+
+.outro__text {
+  max-width: 36ch;
+  font-size: clamp(1.05rem, 1.4vw, 1.4rem);
+  opacity: 0.85;
+}

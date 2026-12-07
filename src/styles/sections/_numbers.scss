@@ -1,0 +1,93 @@
+@use '../abstracts' as *;
+
+.numbers {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.numbers__media,
+.numbers__shade {
+  position: absolute;
+  inset: 0;
+}
+
+.numbers__shade {
+  background: rgba(11, 11, 13, 0.6);
+}
+
+.numbers__inner {
+  position: relative;
+  z-index: z(content);
+  width: 100%;
+  padding: 16vh var(--gutter);
+}
+
+.numbers__grid {
+  display: grid;
+  gap: 56px 6vw;
+
+  @include respond(md) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9vh 6vw;
+  }
+}
+
+.stat {
+  padding-top: 22px;
+  border-top: 1px solid rgba(244, 239, 230, 0.28);
+}
+
+.stat__value {
+  display: flex;
+  gap: 0.18em;
+  align-items: baseline;
+  font-family: var(--font-display);
+  @include fluid(font-size, 48px, 112px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+// the real value (ghost) keeps the width; the animated twin is stacked on top of it
+.stat__num {
+  display: inline-grid;
+}
+
+.stat__ghost,
+.stat__live {
+  grid-area: 1 / 1;
+}
+
+.stat__live {
+  visibility: hidden;
+}
+
+.stat.is-counting {
+  .stat__ghost {
+    visibility: hidden;
+  }
+
+  .stat__live {
+    visibility: visible;
+  }
+}
+
+.stat__unit {
+  font-size: 0.42em;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.stat__label {
+  max-width: 28ch;
+  margin-top: 14px;
+  opacity: 0.78;
+}

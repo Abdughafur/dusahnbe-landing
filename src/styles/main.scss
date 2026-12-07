@@ -1,0 +1,24 @@
+// Entry point. Partials are pulled in with @use only (no @import).
+@use 'base/reset';
+@use 'base/root';
+@use 'base/typography';
+
+@use 'components/button';
+@use 'components/lang-switch';
+@use 'components/cursor';
+@use 'components/video';
+@use 'components/nav';
+@use 'components/progress';
+
+@use 'sections/preloader';
+@use 'sections/hero';
+@use 'sections/manifesto';
+@use 'sections/numbers';
+@use 'sections/chapter';
+@use 'sections/spring';
+@use 'sections/newcity';
+@use 'sections/stadium';
+@use 'sections/evening';
+@use 'sections/night';
+@use 'sections/outro';
+@use 'sections/footer';

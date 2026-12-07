@@ -1,0 +1,71 @@
+@use '../abstracts' as *;
+
+// 8. Evening: a huge orange → pink → violet headline whose gradient (--grad-x) and position follow
+// the scroll, then two framed videos.
+
+.evening {
+  padding: 16vh 0;
+  overflow: hidden;
+}
+
+.evening__head {
+  display: grid;
+  gap: 26px;
+  justify-items: start;
+  padding: 0 var(--gutter);
+}
+
+.evening__title {
+  --grad-x: 0%;
+  @include fluid(font-size, 56px, 184px);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+  color: #ffb070;
+  white-space: nowrap;
+
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    color: transparent;
+    background-image: linear-gradient(90deg, #ffc27a 0%, #ff8a5c 22%, #ff5f8f 45%, #b77bff 70%, #ffc27a 100%);
+    background-position: var(--grad-x) 50%;
+    background-size: 260% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+
+  @include respond-down(md) {
+    white-space: normal;
+  }
+}
+
+.evening__media {
+  display: grid;
+  gap: 48px;
+  padding: 10vh var(--gutter) 0;
+
+  @include respond(md) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 9vh 2vw;
+    align-items: end;
+  }
+}
+
+.evening__wide {
+  @include respond(md) {
+    grid-column: 1 / -1;
+    aspect-ratio: 21 / 9;
+  }
+}
+
+.evening__text {
+  @include respond(md) {
+    grid-column: 1 / 5;
+    align-self: center;
+  }
+}
+
+.evening__side {
+  @include respond(md) {
+    grid-column: 6 / -1;
+  }
+}

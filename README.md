@@ -3,9 +3,27 @@
 A bilingual (Tajik / English) scroll-driven landing page about Dushanbe, built from four source
 videos. Vite + TypeScript, SASS, GSAP (ScrollTrigger, SplitText, CustomEase) and Lenis.
 
+[Live website](https://dushanbe-cinematic.dependablegrebe9.chatgpt.site) ·
+[Source code](https://github.com/eshonovff/dusahnbe)
+
+## Гирифтани код / Quick start
+
+Барои гирифтани source code тугмаи **Code → Download ZIP**-ро пахш кунед ё репозиторияро clone кунед:
+
+```bash
+git clone https://github.com/eshonovff/dusahnbe.git
+cd dusahnbe
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. The processed videos, posters and animation frames are included
+in `public/media/`, so you can run and build the website immediately. The original source videos
+are only needed if you want to regenerate the media.
+
 ## Requirements
 
-- Node.js 20+
+- Node.js 20.19+ or 22.12+ (a supported version matching Vite's requirements)
 - `ffmpeg` and `ffprobe` on `PATH`, built with libx264 and libvpx-vp9 (only for `npm run media`)
 
 ## Install

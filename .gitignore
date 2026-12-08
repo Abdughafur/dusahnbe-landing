@@ -5,3 +5,6 @@ media-tmp
 media-check
 .DS_Store
 *.log
+.env
+.env.*
+!.env.example
